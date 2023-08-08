@@ -2,14 +2,14 @@
 
 ## 회원가입 요청
 
-- **URL**: `/signupRequest`
+- **URL**: `/signup/post`
 - **method**: POST
 - **return**: `true` | `false`
 - **기능**: 전달된 양식(아이디, 비밀번호, 이메일)을 기반으로 새로운 회원을 회원 테이블에 추가한다.
 
 ## 로그인 요청
 
-- **URL**: `/loginRequest`
+- **URL**: `/login/post`
 - **method**: POST
 - **return**:
 `
