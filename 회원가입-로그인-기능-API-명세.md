@@ -12,7 +12,13 @@
    email: {이메일}
 }
 `
-- **return**: `true` | `false`
+- **return**:
+`
+{
+   result: True | False,
+   message: {응답메시지} | null
+}
+`
 - **기능**: 전달된 양식(아이디, 비밀번호, 이메일)을 기반으로 새로운 회원을 회원 테이블에 추가한다.
 
 ## 로그인 요청
