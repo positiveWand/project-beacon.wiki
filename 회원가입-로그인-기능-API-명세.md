@@ -4,6 +4,14 @@
 
 - **URL**: `/signup/post`
 - **method**: POST
+- **input**:
+`
+{
+   id: {사용자 ID},
+   password: {비밀번호},
+   email: {이메일}
+}
+`
 - **return**: `true` | `false`
 - **기능**: 전달된 양식(아이디, 비밀번호, 이메일)을 기반으로 새로운 회원을 회원 테이블에 추가한다.
 
@@ -11,6 +19,13 @@
 
 - **URL**: `/login/post`
 - **method**: POST
+- **input**:
+`
+{
+   id: {사용자 ID},
+   password: {비밀번호}
+}
+`
 - **return**:
 `
 {
