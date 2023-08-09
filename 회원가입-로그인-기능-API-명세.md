@@ -44,7 +44,7 @@
 ## 로그아웃 요청
 
 - **URL**: `/logout/post`
-- **method**: POST
+- **method**: GET
 - **input**: 없음
 - **return**:
 `
