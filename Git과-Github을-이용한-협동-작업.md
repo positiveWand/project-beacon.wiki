@@ -30,7 +30,7 @@ git push
 ## 4. push한 작업 pull request 요청하기
 작업한 브랜치가 Github에 등록됐다면 해당 브랜치에 대한 pull request를 요청합니다.  
 프로젝트 Github페이지의 "Pull requests" > "New Pull request" 에서 등록한 브랜치에 대한 pull request 생성.  
-그렇게 생성된 pull request는 검토를 거쳐 main 브랜치에 병합됨.
+그렇게 생성된 pull request는 검토를 거쳐 main 브랜치에 병합될 것임.
 
 ## 5. 필요가 없어진 브랜치 삭제하기
 작업했던 브랜치가 main 브랜치에 병합됐다면 그 역할을 다하였으므로 삭제해줍니다.
