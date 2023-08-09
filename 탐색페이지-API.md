@@ -19,10 +19,10 @@
 - **return**:
 `
 {
-   favorites: Beacon[]
+   favorites: string[]
 }
 `
-- **기능**: 현재 세션의 사용자의 즐겨찾기 목록을 반환한다.
+- **기능**: 현재 세션의 사용자의 즐겨찾기한 항로표지들의 ID 목록을 반환한다.
 
 ## 즐겨찾기 추가
 - **URL**: `/beacon/favorites`
