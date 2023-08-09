@@ -53,6 +53,7 @@
          feature_installDate: {장비 설치 일자},
          feature_uninstallDate: {장비 철거 일자}
       }...],
+      ...
    },
    inspectionInfo: [{
       inspection_id: {장비 ID},
