@@ -2,7 +2,7 @@
 
 ## 회원가입 요청
 
-- **URL**: `/signup/post`
+- **URL**: `/signup/request`
 - **method**: POST
 - **input**:
 `
@@ -23,7 +23,7 @@
 
 ## 로그인 요청
 
-- **URL**: `/login/post`
+- **URL**: `/login/rquest`
 - **method**: POST
 - **input**:
 `
@@ -43,7 +43,7 @@
 
 ## 로그아웃 요청
 
-- **URL**: `/logout/post`
+- **URL**: `/logout/request`
 - **method**: GET
 - **input**: 없음
 - **return**:
