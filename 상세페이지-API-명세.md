@@ -29,3 +29,43 @@
    - 항로표지 정비 정보: DB 내에 저장된 정비 이력을 리스트로 가진다, 정비 시작 일자를 기준으로 정렬한다.
    - 항로표지 신호수신 정보: DB에 저장된 항로표지 측정 데이터로부터 데이터 수신 여부 현황을 파악하여 장비별로 true | false 형태로 표현
    - 항로표지 예측 정보: 추후 결정
+```json
+{
+   basicInfo: {
+      beacon_id: {항로표지 식별자},
+      beacon_name: {항로표지 이름},
+      beacon_type: {항로표지 종류},
+      beacon_lat: {항로표지 위도},
+      beacon_lng: {항로표지 경도},
+      beacon_group: {항로표지 소유},
+      beacon_purpse: {항로표지 설치목적},
+      beacon_office: {항로표지 관할청},
+      beacon_installDate: {항로표지 설치일자},
+      beacon_color: {항로표지 색깔},
+      beacon_lightColor: {항로표지 등색깔},
+      beacon_lightCharacteristic: {항로표지 등질},
+      beacon_lightSignalPeriod: {항로표지 등주기}
+   },
+   featureInfo: {
+      rtu: [{
+         feature_id: {장비 ID},
+         beacon_id:  {장비가 장착되는 표지 ID},
+         feature_installDate: {장비 설치 일자},
+         feature_uninstallDate: {장비 철거 일자}
+      }...],
+   },
+   inspectionInfo: [{
+      inspection_id: {장비 ID},
+      beacon_id:  {장비가 장착되는 표지 ID},
+      inspection_purpose: {장비 종류},
+      feature_installDate: {장비 설치 일자},
+      feature_uninstallDate: {장비 철거 일자}
+   }...],
+   signalInfo: {
+      미정
+   },
+   predictionInfo: {
+      미정
+   }
+}
+```
