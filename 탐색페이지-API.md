@@ -12,6 +12,18 @@
 `
 - **기능**: 탐색페이지에서 사용될 Beacon타입의 객체 목록을 리스트 형태로 반환.
 
+## 즐겨찾기 목록
+- **URL**: `/beacon/favorites`
+- **method**: GET
+- **input**: 없음
+- **return**:
+`
+{
+   favorites: Beacon[]
+}
+`
+- **기능**: 현재 세션의 사용자의 즐겨찾기 목록을 반환한다.
+
 ## 즐겨찾기 추가
 - **URL**: `/beacon/favorites`
 - **method**: POST
