@@ -1,6 +1,6 @@
 # 상세페이지 관련 API
 
-## 항로표지 상세 정보
+## 항로표지 이미지
 - **URL**: `/beacon/image?id={항로표지ID}`
 - **method**: GET
 - **input**: 쿼리 파라미터 id - 원하는 항로표지 ID
