@@ -38,7 +38,7 @@
       beacon_lat: {항로표지 위도},
       beacon_lng: {항로표지 경도},
       beacon_group: {항로표지 소유},
-      beacon_purpse: {항로표지 설치목적},
+      beacon_purpose: {항로표지 설치목적},
       beacon_office: {항로표지 관할청},
       beacon_installDate: {항로표지 설치일자},
       beacon_color: {항로표지 색깔},
