@@ -13,7 +13,7 @@
 - **기능**: 탐색페이지에서 사용될 Beacon타입의 객체 목록을 리스트 형태로 반환.
 
 ## 즐겨찾기 목록
-- **URL**: `/beacon/favorites`
+- **URL**: `/beacon/favorites/all`
 - **method**: GET
 - **input**: 없음
 - **return**:
@@ -23,6 +23,16 @@
 } | null
 `
 - **기능**: 현재 세션의 사용자의 즐겨찾기한 항로표지들의 ID 목록을 반환한다. 사용자가 로그인되어있지 않다면 `null`을 반환한다.
+
+## 즐겨찾기 확인
+- **URL**: `/beacon/favorites?id={항로표지ID}`
+- **method**: GET
+- **input**: 쿼리 파라미터 id - 원하는 항로표지 ID
+- **return**:
+`
+true | false
+`
+- **기능**: 전달된 ID의 항로표지가 현재 세션의 사용자의 즐겨찾기 목록 포함 여부를 반환한다.
 
 ## 즐겨찾기 추가
 - **URL**: `/beacon/favorites`
