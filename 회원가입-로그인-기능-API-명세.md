@@ -15,7 +15,7 @@
 - **return**:
 `
 {
-   result: True | False,
+   result: true | false,
    message: {응답메시지} | null
 }
 `
