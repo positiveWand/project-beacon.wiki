@@ -110,13 +110,54 @@
 - **기능**: DB에 저장된 항로표지 측정 데이터로부터 데이터 수신 여부 현황을 파악하여 장비별로 true | false 형태로 표현
 
 ## 항로표지 예측 및 분석 정보
-- **URL**: `/beacon/predictionInfo?id={항로표지ID}`
+### 예측 로그 조회(가장 최근)
+- **URL**: `/beacon/predictionInfo/latest?id={항로표지ID}`
 - **method**: GET
-- **input**:  쿼리 파라미터 id - 조회하고자하는 항로표지 ID
+- **input**:
+   - **쿼리 파라미터**
+      - id: 조회하고자하는 항로표지 ID
+   - **Body(JSON)**
+      - `{ type: [prediction 종류 리스트] }`
 - **return**:
-`
+```
 {
-   미정
+   {type명}: {type content},
+   ...
 }
-`
+```
 - **기능**: 항로표지 예측 정보 반환
+
+### 예측 로그 조회(범위)
+- **URL**: `/beacon/predictionInfo/range?id={항로표지ID}`
+- **method**: GET
+- **input**:
+   - **쿼리 파라미터**
+      - id: 조회하고자하는 항로표지 ID
+   - **Body(JSON)**
+      - `{ type: [prediction 종류 리스트], start: {구간 시작 시간}, end: {구간 시작 시간} | null }`
+- **return**:
+```
+{
+   {type명}: {
+      {시간}: {값},
+      ...
+   },
+   ...
+}
+```
+
+### 측정 데이터 조회
+- **URL**: `/beacon/sensor?id={항로표지ID}`
+- **method**: GET
+- **input**:
+   - **쿼리 파라미터**
+      - id: 조회하고자하는 항로표지 ID
+   - **Body(JSON)**
+      - `{ column: {원하는 측정 데이터 종류}, start: {구간 시작 시간}, end: {구간 시작 시간} | null }`
+- **return**:
+```
+{
+   {시간}: {값},
+   ...
+}
+```
