@@ -139,7 +139,7 @@
 ```
 {
    {type명}: [
-      {{시간}: {type content}},
+      { time: {시간}, content: {type content} },
       ...
    ],
    ...
@@ -158,7 +158,7 @@
 - **return**:
 ```
 [
-   {{시간}: {칼럼 값}},
+   { time: {시간}, content: {type content} },
    ...
 ]
 ```
