@@ -134,7 +134,7 @@
    - **쿼리 파라미터**
       - id: 조회하고자하는 항로표지 ID
    - **Body(JSON)**
-      - `{ type: [prediction 종류 리스트], start: {구간 시작 시간}, end: {구간 시작 시간} | null }`
+      - `{ type: [prediction 종류 리스트], start: {구간 시작 시간}, end: {구간 끝 시간} | null }`
 - **return**:
 ```
 {
@@ -154,7 +154,7 @@
    - **쿼리 파라미터**
       - id: 조회하고자하는 항로표지 ID
    - **Body(JSON)**
-      - `{ column: {원하는 측정 데이터 종류}, start: {구간 시작 시간}, end: {구간 시작 시간} | null }`
+      - `{ column: {원하는 측정 데이터 종류}, start: {구간 시작 시간}, end: {구간 끝 시간} | null }`
 - **return**:
 ```
 [
