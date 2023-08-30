@@ -158,7 +158,7 @@
 - **return**:
 ```
 [
-   { time: {시간}, content: {type content} },
+   { time: {시간}, content: {칼럼-시간 값} },
    ...
 ]
 ```
