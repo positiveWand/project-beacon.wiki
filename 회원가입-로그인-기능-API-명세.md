@@ -23,7 +23,7 @@
 
 ## 로그인 요청
 
-- **URL**: `/login/rquest`
+- **URL**: `/login/request`
 - **method**: POST
 - **input**:
 `
